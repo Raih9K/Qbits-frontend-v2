@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="76" height="76" viewBox="0 0 76 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 27109">
+<circle id="Ellipse 81" cx="38" cy="38" r="38" fill="#2699FB"/>
+<g id="Group 27108">
+<path id="Vector 63" d="M24 24L52.5 52.5" stroke-width="3" stroke-linecap="round" stroke="white"/>
+<path id="Vector 64" d="M24 52.5L52.5 24" stroke-width="3" stroke-linecap="round" stroke="white"/>
+</g>
+<g id="Group 27106">
+<path id="Ellipse 20" d="M38.328 75.656C58.9437 75.656 75.656 58.9437 75.656 38.328C75.656 17.7123 58.9437 1 38.328 1C17.7123 1 1 17.7123 1 38.328C1 58.9437 17.7123 75.656 38.328 75.656Z" fill="url(#paint0_linear_0_503)"/>
+<path id="Union 2" d="M21.486 58.428C22.4501 58.1936 23.3334 57.7042 24.0434 57.0112C24.7534 56.3182 25.2641 55.4471 25.522 54.489C22.8618 52.7088 20.6763 50.3063 19.155 47.49C17.6337 44.6737 16.8225 41.5288 16.792 38.328C16.792 27.228 26.434 18.228 38.328 18.228C50.222 18.228 59.862 27.228 59.862 38.328C59.862 49.428 50.22 58.428 38.328 58.428C37.309 58.4282 36.2912 58.3614 35.281 58.228C32.9133 58.6106 30.5172 58.7889 28.119 58.761C25.9038 58.7622 23.6899 58.6511 21.486 58.428Z" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_503" x1="38.328" y1="1" x2="38.328" y2="75.656" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2699FB"/>
+<stop offset="1" stop-color="#134D7E"/>
+</linearGradient>
+</defs>
+</svg>
