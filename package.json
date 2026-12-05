@@ -10,9 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "bkash-payment-gateway": "^2.0.1",
     "lucide-react": "^1.87.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "sslcommerz-lts": "^1.2.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
