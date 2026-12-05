@@ -1,0 +1,341 @@
+{
+  "lania-mx2": {
+    "name": "Lania MX2",
+    "subtitle": "Compact desktop powerhouse engineered with AMD Ryzen™ 7 4800H.",
+    "cta": "Buy Lania MX2",
+    "specs": [
+      {
+        "category": "Processor",
+        "items": [
+          { "label": "CPU", "value": "AMD Ryzen™ 7 4800H Processor (8 Cores, 16 Threads)" },
+          { "label": "Clock Speed", "value": "2.9 GHz Base, up to 4.2 GHz Max Boost" }
+        ]
+      },
+      {
+        "category": "Graphics",
+        "items": [
+          { "label": "GPU", "value": "AMD Radeon™ Graphics" },
+          { "label": "Display Support", "value": "Up to 3 simultaneous displays (Dual HDMI + DisplayPort)" }
+        ]
+      },
+      {
+        "category": "Memory & Storage",
+        "items": [
+          { "label": "Memory", "value": "16GB DDR4 Dual-Channel SO-DIMM (Expandable)" },
+          { "label": "Storage", "value": "Green SN350 NVMe SSD, up to 2TB (Up to 3200MB/s read)" },
+          { "label": "Expansion", "value": "TF Card Slot" }
+        ]
+      },
+      {
+        "category": "Ports & Connectivity",
+        "items": [
+          { "label": "USB", "value": "3× USB 3.0, 1× USB Type-C (Data transfer)" },
+          { "label": "Video Output", "value": "2× HDMI, 1× DisplayPort (DP)" },
+          { "label": "Networking", "value": "Gigabit LAN (RJ45), Dual-Band Wi-Fi 6 (802.11 ac/b/g/n), Bluetooth" }
+        ]
+      },
+      {
+        "category": "Dimensions & Design",
+        "items": [
+          { "label": "Size", "value": "130mm (L) × 126.5mm (W) × 53mm (H)" },
+          { "label": "Chassis", "value": "Sleek, durable minimalist metal chassis" },
+          { "label": "Cooling", "value": "Advanced thermal design with expansive heatsink" }
+        ]
+      }
+    ],
+    "drivers": [
+      {
+        "id": "mx2-bios",
+        "title": "Lania MX2 BIOS & Firmware Update",
+        "version": "v2.04",
+        "date": "2026-08-14",
+        "size": "18.4 MB",
+        "os": ["Windows 11", "Windows 10", "Linux"],
+        "desc": "Improves thermal fan curve stability and USB-C data transfer reliability."
+      },
+      {
+        "id": "mx2-gpu",
+        "title": "AMD Ryzen™ 7 4800H Chipset & Radeon™ Graphics",
+        "version": "v24.10.1",
+        "date": "2026-09-02",
+        "size": "642 MB",
+        "os": ["Windows 11", "Windows 10"],
+        "desc": "Official AMD Adrenalin & chipset package for Lania MX2."
+      },
+      {
+        "id": "mx2-wifi",
+        "title": "Dual-Band Wi-Fi 6 & Bluetooth Driver",
+        "version": "v3.2.0",
+        "date": "2026-07-20",
+        "size": "44.8 MB",
+        "os": ["Windows 11", "Windows 10"],
+        "desc": "802.11 ac/b/g/n wireless and Bluetooth 5.2 driver package."
+      },
+      {
+        "id": "mx2-manual",
+        "title": "Lania MX2 User Manual & Quick Start Guide",
+        "version": "PDF",
+        "date": "2026-05-01",
+        "size": "4.6 MB",
+        "os": ["Windows 11", "Windows 10", "Linux"],
+        "desc": "Complete setup instructions, VESA mounting guide, and port diagram."
+      }
+    ]
+  },
+  "cassiopeia-r5": {
+    "name": "Cassiopeia R5",
+    "subtitle": "PRO-grade 15.6\" laptop powered by AMD Ryzen™ 5 PRO 5650H (Model C15-1612G).",
+    "cta": "Buy Cassiopeia R5",
+    "specs": [
+      {
+        "category": "Processor & Graphics",
+        "items": [
+          { "label": "CPU", "value": "AMD Ryzen™ 5 PRO 5650H (6 Cores, 12 Threads, up to 4.2 GHz, 16MB L3 Cache)" },
+          { "label": "GPU", "value": "Integrated AMD Radeon™ Graphics" }
+        ]
+      },
+      {
+        "category": "Display",
+        "items": [
+          { "label": "Panel", "value": "15.6-inch Full HD (1920 × 1080) IPS Display" }
+        ]
+      },
+      {
+        "category": "Memory & Storage",
+        "items": [
+          { "label": "Memory", "value": "8GB / 16GB 3200MHz DDR4 • Dual SO-DIMM expandable up to 64GB" },
+          { "label": "Storage", "value": "M.2 2280 PCIe 3.0 NVMe SSD • Dual slots expandable up to 4TB" }
+        ]
+      },
+      {
+        "category": "Ports & Connectivity",
+        "items": [
+          { "label": "USB-C", "value": "2× USB-C (1× PD 3.0 + DP 1.4 + Data, 1× Data only)" },
+          { "label": "USB-A & Video", "value": "1× USB-A 3.2 Gen 1, 1× USB-A 2.0, 1× HDMI 1.4, 3.5mm Combo Audio" },
+          { "label": "Wireless", "value": "Wi-Fi 6 & Bluetooth" }
+        ]
+      },
+      {
+        "category": "Security, Weight & Warranty",
+        "items": [
+          { "label": "Privacy & Input", "value": "Physical Camera Privacy Shutter • Full-Size Ergonomic Keyboard" },
+          { "label": "Weight", "value": "2.207 kg" },
+          { "label": "Warranty", "value": "3-Year Official Qbits Brand Warranty" }
+        ]
+      }
+    ],
+    "drivers": [
+      {
+        "id": "r5-bios",
+        "title": "Cassiopeia R5 BIOS & EC Firmware",
+        "version": "v1.18",
+        "date": "2026-09-10",
+        "size": "16.2 MB",
+        "os": ["Windows 11", "Windows 10", "Linux"],
+        "desc": "Optimizes USB-C PD 3.0 charging and battery thermal management."
+      },
+      {
+        "id": "r5-amd",
+        "title": "AMD Ryzen™ 5 PRO 5650H Chipset & Radeon™ Driver",
+        "version": "v24.11.2",
+        "date": "2026-10-05",
+        "size": "618 MB",
+        "os": ["Windows 11", "Windows 10"],
+        "desc": "Full APU graphics, power plan, and PCIe controller drivers."
+      },
+      {
+        "id": "r5-audio-net",
+        "title": "Wi-Fi 6, Bluetooth & HD Audio Driver",
+        "version": "v4.1.0",
+        "date": "2026-08-22",
+        "size": "52.4 MB",
+        "os": ["Windows 11", "Windows 10"],
+        "desc": "Wireless networking and combo audio jack driver package."
+      },
+      {
+        "id": "r5-manual",
+        "title": "Cassiopeia R5 Service & Upgrade Manual",
+        "version": "PDF",
+        "date": "2026-06-15",
+        "size": "5.8 MB",
+        "os": ["Windows 11", "Windows 10", "Linux"],
+        "desc": "RAM/SSD upgrade guide, privacy shutter usage, and port reference."
+      }
+    ]
+  },
+  "lumina-15f": {
+    "name": "Lumina 15F",
+    "subtitle": "15.6\" Full HD IPS Portable Monitor (Model L4D4B) • 4mm ultra-slim, 750g.",
+    "cta": "Buy Lumina 15F",
+    "specs": [
+      {
+        "category": "Display",
+        "items": [
+          { "label": "Screen Size & Type", "value": "15.6 inches • IPS Flat (16:9), 1920 × 1080 Full HD, 60 Hz" },
+          { "label": "Color & Brightness", "value": "250 nits • 1200:1 Contrast • 92% sRGB, 79% DCI-P3 (16.2M colors)" },
+          { "label": "Viewing & Eye Care", "value": "170° / 178° Wide Viewing Angle • Low Blue Light Mode" }
+        ]
+      },
+      {
+        "category": "Ports & Audio",
+        "items": [
+          { "label": "Connectivity", "value": "2× Full-Function USB Type-C (Video + Power), 1× Mini-HDMI, 1× 3.5mm Audio" },
+          { "label": "Speakers", "value": "Built-in Dual Speakers (2 × 1W)" }
+        ]
+      },
+      {
+        "category": "Size, Box & Warranty",
+        "items": [
+          { "label": "Dimensions & Weight", "value": "36 cm × 22 cm × 4 mm profile • 750 grams" },
+          { "label": "In the Box", "value": "Lumina 15F, HDMI cable, Type-C cable, 10W USB-C adapter, Foldable Cover Stand, Manual" },
+          { "label": "Warranty", "value": "1-Year Official Qbits Brand Warranty" }
+        ]
+      }
+    ],
+    "drivers": [
+      {
+        "id": "lumina-icc",
+        "title": "Lumina 15F Factory Color Profile (92% sRGB .ICM)",
+        "version": "v1.0",
+        "date": "2026-07-01",
+        "size": "1.2 MB",
+        "os": ["Windows 11", "Windows 10", "Linux"],
+        "desc": "Calibrated ICC/ICM color profile for accurate 92% sRGB display output."
+      },
+      {
+        "id": "lumina-manual",
+        "title": "Lumina 15F User Manual & OSD Guide",
+        "version": "PDF",
+        "date": "2026-06-01",
+        "size": "3.4 MB",
+        "os": ["Windows 11", "Windows 10", "Linux"],
+        "desc": "Single-cable USB-C setup, Mini-HDMI guide, and Low Blue Light OSD controls."
+      }
+    ]
+  },
+  "sigma-15": {
+    "name": "Sigma 15",
+    "subtitle": "15.6\" Ultrabook engineered with lightweight aluminum unibody.",
+    "cta": "Buy Sigma 15",
+    "specs": [
+      { "category": "Display & Design", "items": [{ "label": "Display", "value": "15.6-inch Full HD IPS Anti-Glare" }, { "label": "Chassis", "value": "Precision Aluminum Unibody" }] },
+      { "category": "Memory & Storage", "items": [{ "label": "RAM & SSD", "value": "16GB DDR4 • 512GB NVMe SSD" }] }
+    ],
+    "drivers": [
+      { "id": "s15-driver", "title": "Sigma 15 Chipset & Audio Pack", "version": "v2.1.0", "date": "2026-07-10", "size": "142 MB", "os": ["Windows 11", "Windows 10"], "desc": "Essential chipset, Wi-Fi, and audio drivers for Sigma 15." },
+      { "id": "s15-manual", "title": "Sigma 15 User Manual", "version": "PDF", "date": "2026-05-12", "size": "3.9 MB", "os": ["Windows 11", "Windows 10", "Linux"], "desc": "Setup and warranty guide for Qbits Sigma 15." }
+    ]
+  },
+  "sigma-x2": {
+    "name": "Sigma X2",
+    "subtitle": "16.0\" QHD+ Creator Flagship powered by Intel® 12th Gen.",
+    "cta": "Buy Sigma X2",
+    "specs": [
+      { "category": "Processor & Display", "items": [{ "label": "CPU", "value": "Intel® Core™ 12th Gen Processor" }, { "label": "Display", "value": "16.0-inch QHD+ High-Color IPS" }] },
+      { "category": "Memory & Storage", "items": [{ "label": "RAM & SSD", "value": "16GB / 32GB RAM • 1TB NVMe Gen4 SSD" }] }
+    ],
+    "drivers": [
+      { "id": "sx2-driver", "title": "Sigma X2 Intel 12th Gen Driver Suite", "version": "v3.0.4", "date": "2026-08-19", "size": "320 MB", "os": ["Windows 11", "Windows 10"], "desc": "Intel Iris Xe Graphics, Thunderbolt, and Wi-Fi 6E drivers." }
+    ]
+  },
+  "lania-x1": {
+    "name": "Lania X1",
+    "subtitle": "Compact Intel® 11th Gen Mini PC for silent everyday productivity.",
+    "cta": "Buy Lania X1",
+    "specs": [
+      { "category": "Processor & Connectivity", "items": [{ "label": "CPU", "value": "Intel® Core™ 11th Gen Processor" }, { "label": "Networking", "value": "Wi-Fi 6 • Gigabit LAN • Bluetooth 5.2" }] },
+      { "category": "Memory & Storage", "items": [{ "label": "RAM & SSD", "value": "16GB DDR4 • 512GB NVMe SSD" }] }
+    ],
+    "drivers": [
+      { "id": "lx1-driver", "title": "Lania X1 BIOS & Chipset Package", "version": "v1.4.2", "date": "2026-06-24", "size": "185 MB", "os": ["Windows 11", "Windows 10", "Linux"], "desc": "Complete driver and BIOS bundle for Lania X1." }
+    ]
+  },
+  "lania-dx2": {
+    "name": "Lania DX2",
+    "subtitle": "Intel® 12th Gen Dual-4K Mini Workstation.",
+    "cta": "Buy Lania DX2",
+    "specs": [
+      { "category": "Processor & Display", "items": [{ "label": "CPU", "value": "Intel® Core™ 12th Gen Processor" }, { "label": "Display", "value": "Dual 4K Display Output (HDMI + DP)" }] },
+      { "category": "Memory & Storage", "items": [{ "label": "RAM & SSD", "value": "16GB DDR4 • 1TB NVMe SSD" }] }
+    ],
+    "drivers": [
+      { "id": "ldx2-driver", "title": "Lania DX2 12th Gen Driver Bundle", "version": "v2.2.0", "date": "2026-08-30", "size": "240 MB", "os": ["Windows 11", "Windows 10"], "desc": "Graphics, chipset, and Wi-Fi 6 drivers for Lania DX2." }
+    ]
+  },
+  "lania-mini-f": {
+    "name": "Lania Mini F",
+    "subtitle": "Powered by Intel® 12th Gen Alder Lake-N95 in a palm-sized 0.35 kg chassis.",
+    "cta": "Buy Lania Mini F",
+    "specs": [
+      {
+        "category": "Processor",
+        "items": [
+          { "label": "CPU", "value": "Intel® 12th Gen Alder Lake-N95 (4 Cores, 4 Threads)" },
+          { "label": "Clock & Cache", "value": "Up to 3.40 GHz Max Turbo • 6 MB Intel® Smart Cache • 15W TDP" }
+        ]
+      },
+      {
+        "category": "Memory & Storage",
+        "items": [
+          { "label": "RAM", "value": "1× SO-DIMM DDR4 3200 MHz (Expandable up to 32 GB)" },
+          { "label": "Storage", "value": "M.2 NVMe PCIe Gen 3.0 SSD" }
+        ]
+      },
+      {
+        "category": "Ports & Connectivity",
+        "items": [
+          { "label": "Ports", "value": "4× USB 3.0 Type-A, 2× HDMI 1.4 Type-A, RJ45 (GbE), 3.5mm Audio, DC Jack" },
+          { "label": "Wireless", "value": "Dual-Band Wi-Fi 5 (2.4GHz / 5GHz), Bluetooth 4.2" }
+        ]
+      },
+      {
+        "category": "Dimensions & Mounting",
+        "items": [
+          { "label": "Size & Weight", "value": "116 × 102.6 × 38 mm • 0.35 kg" },
+          { "label": "Mount", "value": "Universal VESA Mount Bracket Included" }
+        ]
+      }
+    ],
+    "drivers": [
+      { "id": "lmf-chipset", "title": "Lania Mini F Intel Alder Lake-N95 Driver Bundle", "version": "v1.3.0", "date": "2026-09-12", "size": "210 MB", "os": ["Windows 11", "Windows 10", "Ubuntu 24.04"], "desc": "Intel UHD Graphics, Chipset, Wi-Fi 5, Bluetooth 4.2, and Realtek GbE LAN drivers." }
+    ]
+  },
+  "atlas-r3": {
+    "name": "Atlas R3",
+    "subtitle": "23.8-inch AMD Ryzen™ 5 3500U All-in-One PC with Radeon™ Vega 8 Graphics.",
+    "cta": "Buy Atlas R3",
+    "specs": [
+      {
+        "category": "Processor & Graphics",
+        "items": [
+          { "label": "CPU", "value": "AMD Ryzen™ 5 3500U (4 Cores, 8 Threads)" },
+          { "label": "Graphics", "value": "AMD Radeon™ Vega 8 Graphics" }
+        ]
+      },
+      {
+        "category": "Memory & Storage",
+        "items": [
+          { "label": "RAM", "value": "DDR4 3200 MHz (Up to 32GB via 2× SO-DIMM)" },
+          { "label": "Storage", "value": "M.2 Gen3 NVMe SSD" }
+        ]
+      },
+      {
+        "category": "Display, Audio & Camera",
+        "items": [
+          { "label": "Display", "value": "23.8\" Full HD (1920×1080) IPS Display" },
+          { "label": "Camera & Audio", "value": "5 MP Retractable HD Webcam • Built-in Mic • 2× 2W Speakers" }
+        ]
+      },
+      {
+        "category": "Ports & Wireless",
+        "items": [
+          { "label": "I/O Ports", "value": "2× USB 3.0, 3× USB 2.0, 1× USB-C 3.1, HDMI 1.4, VGA, SD Slot, RJ45 LAN, MIC & Line-Out" },
+          { "label": "Wireless", "value": "Wi-Fi 5 Dual-Band • Bluetooth 4.2" }
+        ]
+      }
+    ],
+    "drivers": [
+      { "id": "ar3-bundle", "title": "Atlas R3 AMD Ryzen 5 3500U & Radeon Vega 8 Driver Bundle", "version": "v2.0.1", "date": "2026-09-18", "size": "295 MB", "os": ["Windows 11", "Windows 10"], "desc": "Chipset, Radeon Vega 8 Graphics, Realtek Audio, Wi-Fi 5, Bluetooth 4.2, and LAN drivers." }
+    ]
+  }
+}
